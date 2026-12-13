@@ -4,7 +4,7 @@ A finite theorem: there exists a 10 Ã— 10 integer matrix with all entries in 1â€
 
 ## Reproduction
 
-The pinned Lean 4.36.0 / Mathlib project includes a fully proved `LatinDet10.lean`, separate statement `Challenge.lean` and solution `Solution.lean`, and Comparator configuration. The deliberate `sorry` in Challenge is the unproved specification only; the Solution uses no unproved axioms. The identical proof and Comparator files passed the [three-kernel check in the originating project](https://github.com/AleksandrG11/pair-covering-design-lab/actions/runs/49085974097). A fresh build of this standalone repository will have its own status.
+The pinned Lean 4.36.0 / Mathlib project includes a fully proved `LatinDet10.lean`, separate statement `Challenge.lean` and solution `Solution.lean`, and Comparator configuration. The deliberate `sorry` in Challenge is the unproved specification only; the Solution uses no unproved axioms. The identical proof and Comparator files passed the [three-kernel check in the originating project](https://github.com/AleksandrG11/pair-covering-design-lab/actions/runs/49085974097). The standalone repository also passed Lean, NanoDa and con-ron and its axiom audit: [successful verification](https://github.com/AleksandrG11/latin-det10-formal/actions/runs/49086435722), tested commit `a1e2c3eb6c0f1873debe0a526e7a6211c966a8e8`.
 
 `python verify.py` independently checks the integer triangular certificate and rejects corrupted matrices, with no extra packages.
 
