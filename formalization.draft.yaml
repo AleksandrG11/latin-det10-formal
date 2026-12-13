@@ -44,11 +44,11 @@ automation:
   spend_usd: "not tracked"
   notes: "The submitting contributor directs the research project; proof code and exposition produced with substantial AI assistance. No personal human proof audit established."
 fidelity:
-  divergences: "Only the exact witness is formalized. No OEIS comparison, upper bound, or search completeness claim is part of the theorem."
+  divergences: "Only the exact witness is formalized. No OEIS comparison, upper bound, or search completeness claim is part of the theorem. The prior preprint predates the formal verification."
 review:
   status: "self-assessed"
   reviewers: ["none"]
-  notes: "The original Lean source compiled and passed an axiom audit. Comparator adaptation requires its own verification. No independent human review established."
+  notes: "The standalone project at commit a1e2c3eb6c0f1873debe0a526e7a6211c966a8e8 passed Comparator (Lean, NanoDa and con-ron) and its axiom audit in GitHub Actions run 49086435722. This is project-side verification, not Palomar acceptance. No independent human review established."
 alignment:
   namespace: "PalomarLatinDet10"
   statements:
