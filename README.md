@@ -11,3 +11,9 @@ The pinned Lean 4.36.0 / Mathlib project includes a fully proved `LatinDet10.lea
 ## Provenance and scope
 
 Submitting contributor and project maintainer: Aleksandr Gaifi. The research, code and formalization were developed with substantial AI assistance; independent human proof review and personal mathematical understanding are not established. This repository is a standalone copy of already-public proof materials; it is not a new discovery or an independent registration. The metadata draft is not yet eligible for submission to Palomar because the repository license has not been selected. No new license grant is asserted.
+
+## External submission preparation
+
+- [OEIS A309985 proposed contribution](OEIS_CONTRIBUTION_DRAFT.md) — exact matrix and citation details; not submitted or accepted.
+- [Compact JavaScript BigInt determinant replay](replay_subset_dp.js) — no dependencies; checks the determinant, Latin property, row-swap sign, transpose invariance, and rejection of an invalid matrix.
+- [Palomar metadata draft](formalization.draft.yaml) — updated with the successful Comparator run. Licence selection and submission remain outstanding.
