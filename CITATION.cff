@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "To cite the mathematical witness, please use the existing preprint below. Cite the repository separately for its machine-checked formalization."
+title: "An explicit order-10 Latin square determinant witness: formal verification"
+type: software
+authors:
+  - family-names: Gaifi
+    given-names: Aleksandr
+    alias: "Submitting contributor and maintainer"
+repository-code: "https://github.com/AleksandrG11/latin-det10-formal"
+abstract: "Lean and exact-arithmetic verification of the explicit order-10 witness. Substantially AI-assisted; no independent human peer review, maximum determinant, or priority claim is made."
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Gaifi
+      given-names: Aleksandr
+  title: "An explicit order-10 Latin square with determinant 36,990,043,200"
+  year: 2026
+  url: "https://hexagonmath.org/2612.01277v1"
+  notes: "Hexagon preprint 2612.01277v1; contributor credit as published. The preprint records primarily AI-generated text and no established human verification."
